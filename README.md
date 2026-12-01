@@ -73,6 +73,7 @@ Pull requests I authored that were merged into the official upstream repositorie
 - **[FOSSBilling/FOSSBilling](https://github.com/FOSSBilling/FOSSBilling/pull/4625)** — Fixed getCurrencyLayerRates calling the retired currencylayer endpoint (api.apilayer.com/currency_data/live): moved the request to api.currencylayer.com/live per the official API spec, with no change to response parsing, plus regression tests for the currency API. Fixes #4624. Merged by admdly on 2026-11-16.
 - **[Primly/hermes-agent](https://github.com/Primly/hermes-agent/pull/1)** — Required a newline boundary for the buffered-steer suffix match, so a mid-line suffix no longer silently retires a distinct live steer (fixes the reported repro in NousResearch/hermes-agent#156975). Merged by Primly on 2026-11-18.
 - **[apache/storm](https://github.com/apache/storm/pull/9296)** (Apache Software Foundation) — Fixed Python 3 incompatibilities in bin/docker-to-squash.py (fixes #9291). Approved by rzo1 and reiabreu and merged by rzo1 on 2026-11-30.
+- **[Adyen/agent-marketplace](https://github.com/Adyen/agent-marketplace/pull/1134)** — Documented pinning a release with `go install @<commit>` in the install docs (fixes #922; Go module major-version semantics: go.mod has no /v5 suffix, so v5.x tags are rejected and pinning must use the tag's commit). Approved and merged by AlexanderGrooff on 2026-12-01.
 
 One further contribution landed through an issue rather than my own pull request:
 

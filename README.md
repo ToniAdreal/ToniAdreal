@@ -55,6 +55,15 @@ Small, honest, executable projects — full test suites, no inflated claims:
 - **[predictive-maintenance-rul](https://github.com/ToniAdreal/predictive-maintenance-rul)** — Remaining-useful-life prediction mini-system for digital-twin predictive maintenance: synthetic run-to-failure generator, health index, degradation-model estimator, honestly benchmarked against a naive baseline (pooled RMSE 29.4 vs 39.9 cycles), 17 tests.
 - **[dataquest-task-lifecycle](https://github.com/ToniAdreal/dataquest-task-lifecycle)** — Reconstruction of a task-lifecycle state machine (13 states, 19 transitions, incl. abandonment/expiration/dispute/resubmit) from a case study: Mermaid diagram generation, SLA deadlines, and a runnable CLI demo.
 
+### Embodied AI / Physical AI
+
+Robot-policy safety and verifiable autonomy, built through global competitions since Oct 2026 — deterministic verdicts and replayable evidence, never model self-report:
+
+- **[twin-teleop](https://github.com/ToniAdreal/twin-teleop)** — Robot-teleoperation digital twin: binary telemetry codec (joint poses/torques + CRC16), deterministic replay, VerifyGate-style trajectory evaluation with PASS/FAIL evidence, Three.js twin viewer. Submitted to the Nebius × NVIDIA Global AI Hackathon (Physical AI track, [public project page](https://devpost.com/software/twinteleop)).
+- **[phail-policy](https://github.com/ToniAdreal/phail-policy)** — Nebius × Positronic Physical AI Competition entry: wrist-camera visual-servo pick policy with deterministic grasp verification, evaluated in MolmoSpaces + RoboLab with a full write-up.
+- **[twinguard-genhacks](https://github.com/ToniAdreal/twinguard-genhacks)** — Bounded-authority robot policy simulator: every motion checked against an explicit authority envelope before execution, refusals hand control back to the human, all decisions in a SHA-256 hash-chained evidence log; demo video rendered by replaying the evidence records. 19 tests.
+- **[gaia-sophia-wisdom-layer](https://github.com/ToniAdreal/gaia-sophia-wisdom-layer)** — GAIA-AI Co-Creating with Sophia: six testable wisdom-and-responsibility laws for social humanoids, a deterministic release-gate validator, and a virtual-robot runtime that enforces gate-validated rule cards per action (handover, harm stop, review-gated resume). 41 tests.
+
 ---
 
 ## Merged Upstream Contributions

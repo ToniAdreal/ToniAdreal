@@ -63,6 +63,7 @@ Robot-policy safety and verifiable autonomy, built through global competitions s
 - **[phail-policy](https://github.com/ToniAdreal/phail-policy)** — Nebius × Positronic Physical AI Competition entry: wrist-camera visual-servo pick policy with deterministic grasp verification, evaluated in MolmoSpaces + RoboLab with a full write-up.
 - **[twinguard-genhacks](https://github.com/ToniAdreal/twinguard-genhacks)** — Bounded-authority robot policy simulator: every motion checked against an explicit authority envelope before execution, refusals hand control back to the human, all decisions in a SHA-256 hash-chained evidence log; demo video rendered by replaying the evidence records. 19 tests.
 - **[gaia-sophia-wisdom-layer](https://github.com/ToniAdreal/gaia-sophia-wisdom-layer)** — GAIA-AI Co-Creating with Sophia: six testable wisdom-and-responsibility laws for social humanoids, a deterministic release-gate validator, and a virtual-robot runtime that enforces gate-validated rule cards per action (handover, harm stop, review-gated resume). 41 tests.
+- **[guarded-sight](https://github.com/ToniAdreal/guarded-sight)** — Offline VLM safety monitor for robot workcells (DEEPX NPU Physical AI Challenge 2027 prototype): the model proposes, a deterministic authority envelope disposes (zone speed caps, hazard stop thresholds, refusal-budget handover), and every decision lands in a hash-chained evidence log with verdict replay. 20 tests.
 
 ---
 

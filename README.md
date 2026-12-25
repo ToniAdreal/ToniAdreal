@@ -235,10 +235,9 @@ Built as a production-grade template for global Web3 developer events. Features 
 - Satellite Mission Operations and Application of Artificial Intelligence Large Language Model Technology Driven by Model-Based Systems Engineering (MBSE) — *Systems Engineering and Electronics*, 2025 ([link](https://www.spacejournal.cn/xtgcydzjs/article/doi/10.12305/j.issn.1001-506X.2025.12.21))
 - GNSS Denied Pose Estimation Based on Improved Point Prompt in Digital Twin Environments — IEEE, 2024 ([link](https://ieeexplore.ieee.org/abstract/document/10795929/))
 
-**Patents** (as listed on LinkedIn)
+**Patent Applications**
 
-- Multi-source heterogeneous data acquisition method, device, and storage medium for unmanned systems — CN119129697A, issued 2025-06-17
-- Unmanned-system task-planning method based on reinforcement learning, and related devices — CN118520197A, filed 2024-06-29, pending
+- 2 invention patent applications: CN120690375A (pending examination) and CN115741682A
 
 ---
 
@@ -273,7 +272,7 @@ Built as a production-grade template for global Web3 developer events. Features 
 
 2023 — 2025      SUSTech                       Research Assistant, Systems Engineering
                  Shenzhen, China
-                 National Innovation Program advisor, 2 patents, 3 papers, 2x national competition prizes
+                 National Innovation Program advisor, 2 patent applications, 3 papers, 2x national competition prizes
 
 2023 — 2024      Sony (China)                  AI Product Designer
                  Shanghai, China
